@@ -1,119 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Get Your Blueprint — Topp Shape</title>
-  <meta name="description" content="Start with the Topp Shape Blueprint: a personalized plan built on Mobility → Stability → Strength." />
-  <link rel="stylesheet" href="style.css?v=7" />
-  <link rel="icon" href="logo-mark.png" />
-</head>
-<body>
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container navbar">
-      <a class="brand" href="index.html">
-        <img src="logo-mark.png" alt="Topp Shape" class="brand-logo" />
-        <span>Topp Shape</span>
-      </a>
-      <nav class="nav" data-nav>
-        <a href="index.html">Home</a>
-        <a href="programs.html">Programs</a>
-        <a href="coaches.html">Coaches</a>
-        <a href="athletes.html">Athletes</a>
-        <a href="blueprint.html" aria-current="page">Blueprint</a>
-        <a href="contact.html">Contact</a>
-        <a href="https://instagram.com/topp95" target="_blank" rel="noopener">Trey’s IG</a>
-      </nav>
-      <button class="burger" data-nav-toggle aria-label="Toggle navigation"><span></span></button>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container">
-        <div class="eyebrow">The Topp Shape Method</div>
-        <h1>Your Blueprint to Lasting Results</h1>
-        <p class="muted">Our 3-step process fixes root causes first—then builds strength that lasts.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container grid grid-3">
-        <div class="surface card"><div class="badge">1</div><h2>Prime</h2><p class="muted">Unlock mobility so you can move freely and reduce pain.</p></div>
-        <div class="surface card"><div class="badge">2</div><h2>Protect</h2><p class="muted">Build stability and bulletproof weak points to prevent injuries.</p></div>
-        <div class="surface card"><div class="badge">3</div><h2>Perform</h2><p class="muted">Gain strength, speed, and power for fat loss, athletics, and life.</p></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container grid" style="grid-template-columns:1.2fr .8fr;gap:18px">
-        <form id="blueprint-form" class="surface card">
-          <h2>Get Your Blueprint</h2>
-          <p class="muted" style="margin-bottom:12px">Tell us about you. We’ll send a custom plan and next steps.</p>
-
-          <div class="grid" style="grid-template-columns:1fr 1fr;gap:12px">
-            <div><label for="bp-name"><strong>Name</strong></label><input id="bp-name" name="name" required /></div>
-            <div><label for="bp-email"><strong>Email</strong></label><input id="bp-email" type="email" name="email" required /></div>
-          </div>
-
-          <div class="grid" style="grid-template-columns:1fr 1fr;gap:12px">
-            <div><label for="bp-phone"><strong>Phone (optional)</strong></label><input id="bp-phone" name="phone" /></div>
-            <div><label for="bp-goal"><strong>Main Goal</strong></label>
-              <select id="bp-goal" name="goal">
-                <option>Fat Loss</option><option>Get Stronger</option><option>Move Without Pain</option><option>Athletic Performance</option>
-              </select>
-            </div>
-          </div>
-
-          <div><label for="bp-service"><strong>Interested In</strong></label>
-            <select id="bp-service" name="service">
-              <option>6-Week Jumpstart</option><option>Personal Training</option><option>Group Classes</option><option>Online Coaching</option><option>Nutrition Coaching</option>
-            </select>
-          </div>
-
-          <div><label for="bp-notes"><strong>Anything we should know?</strong></label>
-            <textarea id="bp-notes" name="notes" rows="5" placeholder="Injuries, schedule, timeline, etc."></textarea>
-          </div>
-
-          <div class="btn-row" style="margin-top:10px">
-            <button class="btn btn--primary" type="submit">Send My Blueprint</button>
-            <a class="btn btn--outline" href="programs.html">See Programs</a>
-          </div>
-
-          <input type="hidden" name="_subject" value="Blueprint Request" />
-        </form>
-
-        <div class="surface card">
-          <h3>Why start here?</h3>
-          <ul class="checks">
-            <li>Clear entry: <strong>6-Week Jumpstart</strong></li>
-            <li>Then choose: PT, Group, or Online</li>
-            <li>Upsell: Nutrition Coaching</li>
-            <li>Works for youth, athletes, adults, seniors</li>
-          </ul>
-          <div class="divider"></div>
-          <h3>Prefer to talk?</h3>
-          <p class="muted">Email <a href="mailto:toppshape1332@gmail.com">toppshape1332@gmail.com</a><br/>or call <a href="tel:16189674755">(618) 967-4755</a></p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="muted">© <span id="year"></span> Topp Shape</div>
-      <div class="footer-nav">
-        <a href="programs.html">Programs</a>
-        <a href="coaches.html">Coaches</a>
-        <a href="athletes.html">Athletes</a>
-        <a href="blueprint.html" aria-current="page">Blueprint</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </div>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
-  <script src="script.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Topp Shape Method™ | Topp Shape Fitness</title><meta name="description" content="Discover the three phases of the Topp Shape Method: Unlock, Control, Perform.">
+<link rel="canonical" href="https://toppshape.fit/blueprint.html"><meta name="theme-color" content="#111111">
+<meta property="og:title" content="The Topp Shape Method™ | Topp Shape Fitness"><meta property="og:description" content="Discover the three phases of the Topp Shape Method: Unlock, Control, Perform."><meta property="og:type" content="website"><meta property="og:url" content="https://toppshape.fit/blueprint.html"><meta property="og:image" content="https://toppshape.fit/gym-3.jpg">
+<link rel="icon" href="logo-mark.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@400;700&family=Montserrat:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=20261223"><script src="script.js?v=20261223" defer></script>
+</head><body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top"><div class="nav-shell">
+<a class="brand" href="index.html" aria-label="Topp Shape Fitness home"><img src="logo-mark.webp" alt="" width="48" height="48"><span>TOPP SHAPE<small>FITNESS</small></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+<nav id="site-nav" class="nav" aria-label="Main navigation"><a href="index.html#method">Method</a><a href="programs.html">Programs</a><a href="index.html#results">Results</a><a href="coaches.html">About</a><a href="contact.html">Contact</a>
+<a class="btn btn--primary nav-cta" href="index.html#contact">Start here <span aria-hidden="true">↗</span></a></nav></div></header><main id="main"><section class="inner-hero"><div class="wrap inner-grid"><div class="inner-copy"><p class="eyebrow">The Topp Shape Method™</p><h1>Unlock.<br>Control.<br><em>Perform.</em></h1><p class="lead">Our signature process develops the body from the ground up. Movement creates opportunity, control builds resilience, and performance expresses your potential.</p><div class="actions"><a class="btn btn--primary" href="index.html#contact">Start with an assessment<span aria-hidden="true">↗</span></a><a class="btn btn--outline" href="index.html#method">Explore the method<span aria-hidden="true">↗</span></a></div></div><img src="gym-3.webp" alt="The Topp Shape Fitness training studio" fetchpriority="high"></div></section><section class="section method" id="method"><div class="wrap">
+<div class="section-head reveal"><div><p class="eyebrow">Our signature process</p><h2>The Topp Shape<br>Method™</h2></div><p class=lead>Every body follows a sequence. We build movement quality first, establish control, and develop strength and performance from a foundation that lasts.</p></div>
+<div class="method-grid" data-method><details class="phase" open><summary><span class="phase-num">01</span><span class="phase-name">Unlock</span><span class="phase-outcome">Freedom to move</span><span class="phase-toggle" aria-hidden="true"></span></summary><div class="phase-body"><h3>Create opportunity</h3><p>Restore movement. Improve joint freedom. Reduce restrictions. Prepare your body to move efficiently.</p><p class="outcome"><strong>Outcome</strong>A body with the freedom to move as it was designed.</p></div></details><details class="phase" ><summary><span class="phase-num">02</span><span class="phase-name">Control</span><span class="phase-outcome">Confidence & precision</span><span class="phase-toggle" aria-hidden="true"></span></summary><div class="phase-body"><h3>Own the movement</h3><p>Develop stability. Improve coordination. Increase balance and body awareness. Build resilience through control.</p><p class="outcome"><strong>Outcome</strong>A body that moves with confidence and precision.</p></div></details><details class="phase" ><summary><span class="phase-num">03</span><span class="phase-name">Perform</span><span class="phase-outcome">Strength & performance</span><span class="phase-toggle" aria-hidden="true"></span></summary><div class="phase-body"><h3>Express your potential</h3><p>Build strength. Develop power. Increase endurance. Enhance athletic and everyday performance.</p><p class="outcome"><strong>Outcome</strong>A body that performs with confidence and fewer limitations.</p></div></details></div>
+<div class="method-end"><p>Unlock opportunity. Gain control. Perform with purpose.</p><a class="btn btn--outline" href="blueprint.html">Explore the method<span aria-hidden="true">↗</span></a></div>
+</div></section><section class="section light"><div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">What you can expect</p><h2>Your first steps.</h2></div><p class=lead>We start with your real life, not a one-size-fits-all workout.</p></div><div class="detail-grid"><div class="detail-item reveal"><h3>Assess</h3><p>Discuss your goals, schedule, training history, and movement needs.</p></div><div class="detail-item reveal"><h3>Build</h3><p>Create an individualized starting plan based on your abilities and goals.</p></div><div class="detail-item reveal"><h3>Progress</h3><p>Develop stability, strength, consistency, and confidence while adapting as needed.</p></div><div class="detail-item reveal"><h3>Reassess</h3><p>Review your movement and progress, then set the next goals.</p></div></div></div></section><section class="section philosophy light" id="philosophy"><div class="wrap"><div class="section-head reveal"><div><p class="eyebrow">What we stand for</p><h2>Built to move.<br>Built to last.</h2></div><p class=lead>Our coaching decisions are guided by five values and five principles. No shortcuts. No gimmicks. Just work that builds lasting capability.</p></div><div class="values reveal"><div><h3>Disciplined</h3><p>Execute the plan, regardless of how we feel.</p></div><div><h3>Accountable</h3><p>Own every outcome.</p></div><div><h3>Exceptional</h3><p>Pursue mastery through continual improvement.</p></div><div><h3>Honest</h3><p>Communicate truthfully, even when it’s difficult.</p></div><div><h3>Helpful</h3><p>Leave every client better than we found them.</p></div></div><div class="principles reveal"><h3>Our coaching principles</h3><div><article><h4>Movement creates opportunity</h4><p>Efficient movement is the foundation of every physical goal.</p></article><article><h4>Control before force</h4><p>Own movement before asking the body to produce more.</p></article><article><h4>Science over trends</h4><p>Evidence, not hype, drives our coaching.</p></article><article><h4>Consistency wins</h4><p>Sustainable habits outperform short-term intensity.</p></article><article><h4>Confidence is earned</h4><p>Physical capability creates lasting confidence.</p></article></div></div></div></section><section class="closing"><div class="wrap"><h2>Move better. Perform better.</h2><a class="btn btn--primary" href="index.html#contact">Start here<span aria-hidden="true">↗</span></a></div></section></main><footer class="site-footer"><div class="wrap footer-grid">
+<div class="footer-brand"><a class="brand" href="index.html"><img src="logo-mark.webp" alt="" width="48" height="48"><span>TOPP SHAPE<small>FITNESS</small></span></a><h2>Unlock. Control. Perform.</h2><p>Movement first. Performance follows.</p></div>
+<div><h3>Training</h3><a href="in-person.html">In-person coaching</a><a href="online.html">Online coaching</a><a href="foundation.html">Pain to performance</a><a href="athletes.html">Athletic performance</a><a href="programs.html">All programs</a></div>
+<div><h3>Explore</h3><a href="blueprint.html">The Topp Shape Method™</a><a href="coaches.html">Meet the coaches</a><a href="index.html#results">Client results</a><a href="contact.html">Contact</a><a class="" href="https://share.google/UUqKtFJ1ZeFyf3sxc" target="_blank" rel="noopener noreferrer">Google Business Profile</a><a class="" href="https://search.google.com/local/writereview?placeid=ChIJUd7qOL0Jd4gRYYn4UczVp1k" target="_blank" rel="noopener noreferrer">Leave a Google review</a></div>
+<div><h3>Connect</h3><a href="tel:+16189674755">(618) 967-4755</a><a href="sms:+16189674755">Text us</a><a href="mailto:toppshape1332@gmail.com">toppshape1332@gmail.com</a><a class="" href="https://www.google.com/maps/dir/?api=1&amp;destination=222+N+11th+St%2C+Murphysboro%2C+IL+62966&amp;destination_place_id=ChIJUd7qOL0Jd4gRYYn4UczVp1k" target="_blank" rel="noopener noreferrer">222 N 11th St<br>Murphysboro, IL 62966</a><a class="" href="https://instagram.com/toppshapefit" target="_blank" rel="noopener noreferrer">Instagram</a><a class="" href="https://facebook.com/ToppShapeFitness" target="_blank" rel="noopener noreferrer">Facebook</a></div>
+</div><div class="wrap footer-bottom"><span>© <span data-year>2026</span> Topp Shape Fitness.</span><a href="https://toppshape.fit">toppshape.fit</a><a href="#top">Back to top ↑</a></div></footer>
+<nav class="mobile-action" aria-label="Quick contact"><a href="tel:+16189674755">Call</a><a href="sms:+16189674755">Text</a><a href="index.html#contact">Start <span aria-hidden="true">↗</span></a></nav></body></html>
